@@ -1,0 +1,9 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pt
+runs/
+idd20k_lite/
+.env
+.vscode/
